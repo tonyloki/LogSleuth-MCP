@@ -1,0 +1,623 @@
+{
+  "metadata": {
+    "dataset_name": "LogSleuth MCP Simulated Security Events",
+    "simulated": true,
+    "disclaimer": "All events, accounts, and RFC 5737 documentation IP addresses (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24) and RFC 1918 private addresses (10.10.0.0/16) in this dataset are entirely simulated for defensive security education and testing. No real credentials or production logs are included.",
+    "time_range_utc": {
+      "start": "2026-12-22T00:10:00Z",
+      "end": "2026-12-22T17:45:00Z"
+    }
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-22T00:10:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.1.15",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Routine VPN login succeeded for user alice from corporate subnet",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T00:25:12Z",
+      "event_type": "file_access",
+      "source_ip": "10.10.1.15",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] User alice accessed quarterly-report-draft.xlsx on portal",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T01:05:30Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.1.22",
+      "username": "bob",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH key login succeeded for developer bob on build-01",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T02:14:00Z",
+      "event_type": "login_failure",
+      "source_ip": "10.10.1.22",
+      "username": "bob",
+      "severity": "LOW",
+      "status": "failure",
+      "message": "[SIMULATED] Single password typo during web portal login for user bob",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T02:14:42Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.1.22",
+      "username": "bob",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] User bob logged into web portal on retry",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T03:00:05Z",
+      "event_type": "service_login",
+      "source_ip": "10.10.5.10",
+      "username": "svc_backup",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Scheduled nightly backup job authenticated via service certificate",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T03:02:10Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 1 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:02:35Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 2 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:03:01Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 3 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:03:28Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 4 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:03:54Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 5 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:04:19Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 6 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:04:45Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH password login attempt 7 for admin from 203.0.113.45",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:05:18Z",
+      "event_type": "login_success",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "CRITICAL",
+      "status": "success",
+      "message": "[SIMULATED] SSH login succeeded for admin from 203.0.113.45 immediately following repeated failures",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T03:06:10Z",
+      "event_type": "privilege_escalation",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "CRITICAL",
+      "status": "success",
+      "message": "[SIMULATED] Account admin elevated session via sudo and modified /etc/sudoers policy",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T03:07:22Z",
+      "event_type": "admin_action",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "CRITICAL",
+      "status": "success",
+      "message": "[SIMULATED] Created new privileged account temp_ops_99 with administrator group membership",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T03:08:50Z",
+      "event_type": "config_change",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "success",
+      "message": "[SIMULATED] Attempted adjustment to SSH daemon audit verbosity setting",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T03:11:05Z",
+      "event_type": "outbound_connection",
+      "source_ip": "203.0.113.45",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "blocked",
+      "message": "[SIMULATED] Firewall blocked unexpected outbound transfer attempt to 203.0.113.200:8443",
+      "log_source": "firewall"
+    },
+    {
+      "timestamp": "2026-12-22T06:30:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Standard morning VPN login for user charlie",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T07:15:11Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.30",
+      "username": "diana",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Standard web portal SSO login for user diana",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:00:12Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "alice",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for alice from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:01:03Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "bob",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for bob from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:01:48Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "charlie",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for charlie from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:02:30Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "diana",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for diana from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:03:17Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "svc_backup",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for svc_backup from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:04:05Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "admin",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for admin from 198.51.100.77 (spray pattern)",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T08:05:10Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.77",
+      "username": "root",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Invalid credentials for root from 198.51.100.77 (spray pattern)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T08:40:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.3.44",
+      "username": "eve",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Normal VPN session started for user eve",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T09:12:15Z",
+      "event_type": "file_access",
+      "source_ip": "10.10.3.44",
+      "username": "eve",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] User eve downloaded product-roadmap.pdf",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T10:15:00Z",
+      "event_type": "login_failure",
+      "source_ip": "192.0.2.10",
+      "username": "finance_mgr",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed VPN authentication for finance_mgr from 192.0.2.10",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T10:16:30Z",
+      "event_type": "login_failure",
+      "source_ip": "192.0.2.25",
+      "username": "finance_mgr",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed VPN authentication for finance_mgr from 192.0.2.25",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T10:18:05Z",
+      "event_type": "login_failure",
+      "source_ip": "192.0.2.50",
+      "username": "finance_mgr",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed VPN authentication for finance_mgr from 192.0.2.50",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T10:19:40Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.88",
+      "username": "finance_mgr",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed VPN authentication for finance_mgr from 203.0.113.88",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T11:00:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.1.15",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Post-lunch web portal login for alice",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T11:30:22Z",
+      "event_type": "firewall_deny",
+      "source_ip": "198.51.100.120",
+      "username": "unknown",
+      "severity": "MEDIUM",
+      "status": "blocked",
+      "message": "[SIMULATED] Firewall dropped inbound TCP port scan probe on port 22 from 198.51.100.120",
+      "log_source": "firewall"
+    },
+    {
+      "timestamp": "2026-12-22T11:30:35Z",
+      "event_type": "firewall_deny",
+      "source_ip": "198.51.100.120",
+      "username": "unknown",
+      "severity": "MEDIUM",
+      "status": "blocked",
+      "message": "[SIMULATED] Firewall dropped inbound TCP port scan probe on port 3389 from 198.51.100.120",
+      "log_source": "firewall"
+    },
+    {
+      "timestamp": "2026-12-22T12:05:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.4.12",
+      "username": "frank",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Standard SSH login for engineer frank on staging-02",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T12:10:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.4.12",
+      "username": "frank",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Secondary SSH session opened by frank on staging-03",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T13:00:00Z",
+      "event_type": "admin_action",
+      "source_ip": "10.10.0.5",
+      "username": "secops_lead",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Routine certificate rotation performed during approved change window",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T14:20:00Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.55",
+      "username": "deploy_bot",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH auth for deploy_bot from 198.51.100.55 (attempt 1)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T14:21:15Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.55",
+      "username": "deploy_bot",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH auth for deploy_bot from 198.51.100.55 (attempt 2)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T14:22:30Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.55",
+      "username": "deploy_bot",
+      "severity": "MEDIUM",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH auth for deploy_bot from 198.51.100.55 (attempt 3)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T14:23:45Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.55",
+      "username": "deploy_bot",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH auth for deploy_bot from 198.51.100.55 (attempt 4)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T14:25:00Z",
+      "event_type": "login_failure",
+      "source_ip": "198.51.100.55",
+      "username": "deploy_bot",
+      "severity": "HIGH",
+      "status": "failure",
+      "message": "[SIMULATED] Failed SSH auth for deploy_bot from 198.51.100.55 (attempt 5)",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T15:00:10Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.30",
+      "username": "diana",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Afternoon VPN reconnect for user diana",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T15:30:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.30",
+      "username": "diana",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Web portal SSO login for user diana",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T16:10:00Z",
+      "event_type": "admin_action",
+      "source_ip": "10.10.0.5",
+      "username": "secops_lead",
+      "severity": "MEDIUM",
+      "status": "success",
+      "message": "[SIMULATED] Disabled suspicious account temp_ops_99 pending review",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T16:12:00Z",
+      "event_type": "firewall_rule_update",
+      "source_ip": "10.10.0.5",
+      "username": "secops_lead",
+      "severity": "MEDIUM",
+      "status": "success",
+      "message": "[SIMULATED] Added temporary block rule for 203.0.113.45 on SSH perimeter",
+      "log_source": "firewall"
+    },
+    {
+      "timestamp": "2026-12-22T16:30:00Z",
+      "event_type": "login_failure",
+      "source_ip": "203.0.113.99",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "failure",
+      "message": "[SIMULATED] Single expired-password login failure for alice from remote IP 203.0.113.99",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T16:45:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.1.15",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Password reset completed and VPN login succeeded for alice",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T17:00:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Evening VPN login for user charlie",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T17:01:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Web portal login for user charlie",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T17:02:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH login for user charlie on dev-01",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T17:03:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH login for user charlie on dev-02",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T17:04:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH login for user charlie on dev-03",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T17:05:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH login for user charlie on dev-04",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T17:06:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.2.18",
+      "username": "charlie",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] SSH login for user charlie on dev-05",
+      "log_source": "ssh_auth"
+    },
+    {
+      "timestamp": "2026-12-22T17:10:00Z",
+      "event_type": "login_success",
+      "source_ip": "10.10.3.44",
+      "username": "eve",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Routine end-of-day portal access for user eve",
+      "log_source": "web_portal"
+    },
+    {
+      "timestamp": "2026-12-22T17:20:00Z",
+      "event_type": "logout",
+      "source_ip": "10.10.1.15",
+      "username": "alice",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Normal logout for user alice",
+      "log_source": "vpn_gateway"
+    },
+    {
+      "timestamp": "2026-12-22T17:30:00Z",
+      "event_type": "privilege_escalation",
+      "source_ip": "198.51.100.77",
+      "username": "temp_ops_99",
+      "severity": "CRITICAL",
+      "status": "failure",
+      "message": "[SIMULATED] Blocked privilege escalation attempt by disabled account temp_ops_99 from 198.51.100.77",
+      "log_source": "iam_audit"
+    },
+    {
+      "timestamp": "2026-12-22T17:45:00Z",
+      "event_type": "logout",
+      "source_ip": "10.10.2.30",
+      "username": "diana",
+      "severity": "LOW",
+      "status": "success",
+      "message": "[SIMULATED] Normal logout for user diana",
+      "log_source": "web_portal"
+    }
+  ]
+}

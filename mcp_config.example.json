@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "logsleuth-mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "C:/Users/Logesh/Documents/itech/LogSleuth-MCP",
+        "python",
+        "-m",
+        "logsleuth.server"
+      ],
+      "env": {
+        "LOGSLEUTH_DB_PATH": "data/logsleuth.db",
+        "LOGSLEUTH_LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
